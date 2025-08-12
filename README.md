@@ -155,7 +155,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-For support, email [your-email] or join our [Discord/Slack community].
+For support, email [sharkarzishan@gmail.com] or join our [Discord/Slack community].
 
 ---
 
